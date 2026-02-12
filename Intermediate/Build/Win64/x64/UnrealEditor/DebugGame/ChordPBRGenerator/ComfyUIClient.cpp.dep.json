@@ -1,0 +1,29 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\gx\\project55\\plugins\\chordpbrgenerator\\source\\chordpbrgenerator\\private\\comfyuiclient.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\gx\\project55\\intermediate\\build\\win64\\x64\\project55editor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\chordpbrgenerator\\definitions.chordpbrgenerator.h",
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\source\\chordpbrgenerator\\public\\comfyuiclient.h",
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\source\\chordpbrgenerator\\public\\chordpbrsettings.h",
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\intermediate\\build\\win64\\unrealeditor\\inc\\chordpbrgenerator\\uht\\chordpbrsettings.generated.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttprequest.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttpbase.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttpresponse.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\http.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\httpmodule.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\platformhttp.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\windows\\windowsplatformhttp.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\http\\public\\genericplatform\\genericplatformhttp.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\websockets\\public\\iwebsocket.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\jsonutilities\\public\\jsonobjectconverter.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\jsonutilities\\public\\jsonobjectwrapper.h",
+            "d:\\epicgame\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\jsonutilities\\uht\\jsonobjectwrapper.generated.h",
+            "d:\\epicgame\\ue_5.5\\engine\\source\\runtime\\online\\websockets\\public\\websocketsmodule.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

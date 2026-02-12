@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\gx\\project55\\plugins\\chordpbrgenerator\\source\\chordpbrgenerator\\private\\chordpbrsession.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\gx\\project55\\intermediate\\build\\win64\\x64\\project55editor\\debuggame\\unrealed\\sharedpch.unrealed.project.nonoptimized.valapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\intermediate\\build\\win64\\x64\\unrealeditor\\debuggame\\chordpbrgenerator\\definitions.chordpbrgenerator.h",
+            "e:\\gx\\project55\\plugins\\chordpbrgenerator\\source\\chordpbrgenerator\\public\\chordpbrsession.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

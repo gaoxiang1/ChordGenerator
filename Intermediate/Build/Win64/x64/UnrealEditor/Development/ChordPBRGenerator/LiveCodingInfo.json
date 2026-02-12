@@ -1,0 +1,25 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.ChordPBRGenerator.cpp.obj": [
+			"ChordPBRGenerator.init.gen.cpp.obj",
+			"ChordPBRSettings.gen.cpp.obj",
+			"ChordUpscalingSubsystem.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"ChordImageUtils.cpp.obj",
+			"ChordPBRBackend.cpp.obj",
+			"ChordPBRGeneratorModule.cpp.obj",
+			"ChordPBRSession.cpp.obj",
+			"ChordPBRSettings.cpp.obj",
+			"ChordPBRSettingsCustomization.cpp.obj",
+			"ChordTextureGenerator.cpp.obj",
+			"ChordUpscalingSubsystem.cpp.obj",
+			"ComfyUIClient.cpp.obj",
+			"ComfyWorkflowUtils.cpp.obj",
+			"GeminiApiClient.cpp.obj",
+			"PreviewMaterialApplier.cpp.obj",
+			"SChordPBRTab.cpp.obj",
+			"SChordUpscalingTab.cpp.obj"
+		]
+	}
+}
